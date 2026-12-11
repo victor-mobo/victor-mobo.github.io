@@ -1,5 +1,8 @@
 # Edit freely. Anything you leave out is simply not shown.
+site_url: https://victor-mobo.github.io
 name: Victor Morales-Bobier
+given_name: Victor
+family_name: Morales-Bobier
 position: MSc Econometrics and Mathematical Economics
 affiliation: London School of Economics
 # email: you@example.com     # uncomment to show on the Contact page
@@ -8,3 +11,32 @@ cv_file: cv.pdf              # put the PDF in files/
 # photo: photo.jpg           # put the image in files/
 links:
   GitHub: https://github.com/victor-mobo
+
+# Used in meta descriptions, llms.txt and schema.org structured data.
+description: >-
+  Victor Morales-Bobier is an economist and MSc student in Econometrics and Mathematical
+  Economics at the London School of Economics, working on public economics: wealth
+  inequality and wealth taxation, tax enforcement, labour economics and housing.
+bio: >-
+  Victor Morales-Bobier is an MSc student in Econometrics and Mathematical Economics at the
+  London School of Economics (2026–27) and holder of the Robert C. Douglas Scholarship.
+  Victor graduated with a BA Honours Specialization in Economics, with Distinction, from Huron
+  University College at Western University (2026), ranked first in the cohort, and worked as a
+  research assistant in urban and housing economics with confidential census microdata in the
+  Statistics Canada Research Data Centre. Victor's current project, "Move, Hide or Pay?",
+  studies how aircraft owners respond to Los Angeles County's use of ADS-B flight-tracking data
+  to enforce aircraft property tax.
+alumni_of:
+  - London School of Economics
+  - Huron University College, Western University
+knows_about:
+  - Public economics
+  - Wealth taxation
+  - Wealth inequality
+  - Tax enforcement
+  - Tax avoidance and evasion
+  - Property taxation
+  - Labour economics
+  - Housing and urban economics
+  - Applied econometrics
+  - Bunching estimation
